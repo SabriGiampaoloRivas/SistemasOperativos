@@ -489,7 +489,6 @@ public void actualizarColaTerminados() {
         guardar = new javax.swing.JButton();
         estadisticas = new javax.swing.JButton();
         graficos = new javax.swing.JButton();
-        jLabel14 = new javax.swing.JLabel();
         cargar = new javax.swing.JButton();
         jpanelcpu2 = new javax.swing.JPanel();
         jLabel21 = new javax.swing.JLabel();
@@ -522,6 +521,7 @@ public void actualizarColaTerminados() {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
+        jPanel1.setBackground(new java.awt.Color(204, 204, 204));
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel1.setFont(new java.awt.Font("Helvetica Neue", 1, 18)); // NOI18N
@@ -529,7 +529,7 @@ public void actualizarColaTerminados() {
         jPanel1.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(380, 10, -1, -1));
 
         jLabel2.setText("COLA DE TERMINADOS");
-        jPanel1.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 450, -1, -1));
+        jPanel1.add(jLabel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(890, 420, -1, -1));
 
         exitqueue.setEditable(false);
         exitqueue.setColumns(20);
@@ -537,10 +537,10 @@ public void actualizarColaTerminados() {
         exitqueue.setFocusable(false);
         jScrollPane1.setViewportView(exitqueue);
 
-        jPanel1.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 470, 620, 170));
+        jPanel1.add(jScrollPane1, new org.netbeans.lib.awtextra.AbsoluteConstraints(870, 440, 620, 170));
 
         jLabel3.setText("POLÍTICA DE PLANIFICACION ACTUAL: ");
-        jPanel1.add(jLabel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(940, 30, -1, 20));
+        jPanel1.add(jLabel3, new org.netbeans.lib.awtextra.AbsoluteConstraints(310, 40, -1, 20));
 
         readyqueue.setEditable(false);
         readyqueue.setColumns(20);
@@ -548,10 +548,10 @@ public void actualizarColaTerminados() {
         readyqueue.setFocusable(false);
         jScrollPane2.setViewportView(readyqueue);
 
-        jPanel1.add(jScrollPane2, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 70, 620, 170));
+        jPanel1.add(jScrollPane2, new org.netbeans.lib.awtextra.AbsoluteConstraints(870, 40, 620, 170));
 
         jLabel4.setText("COLA DE LISTOS");
-        jPanel1.add(jLabel4, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 50, -1, -1));
+        jPanel1.add(jLabel4, new org.netbeans.lib.awtextra.AbsoluteConstraints(890, 20, -1, -1));
 
         politicaPlanificacion.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Item 1", "Item 2", "Item 3", "Item 4" }));
         politicaPlanificacion.addActionListener(new java.awt.event.ActionListener() {
@@ -559,17 +559,17 @@ public void actualizarColaTerminados() {
                 politicaPlanificacionActionPerformed(evt);
             }
         });
-        jPanel1.add(politicaPlanificacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(960, 60, 180, -1));
+        jPanel1.add(politicaPlanificacion, new org.netbeans.lib.awtextra.AbsoluteConstraints(330, 70, 180, -1));
 
         clockLabel.setText("CICLO DE RELOJ GLOBAL: 0");
-        jPanel1.add(clockLabel, new org.netbeans.lib.awtextra.AbsoluteConstraints(660, 30, -1, -1));
-        jPanel1.add(tickDurationSpinner, new org.netbeans.lib.awtextra.AbsoluteConstraints(790, 60, -1, -1));
+        jPanel1.add(clockLabel, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 40, -1, -1));
+        jPanel1.add(tickDurationSpinner, new org.netbeans.lib.awtextra.AbsoluteConstraints(160, 70, -1, -1));
 
         jLabel5.setText("(duración en ms)");
-        jPanel1.add(jLabel5, new org.netbeans.lib.awtextra.AbsoluteConstraints(680, 60, -1, -1));
+        jPanel1.add(jLabel5, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 70, -1, -1));
 
         jLabel6.setText("COLA DE BLOQUEADOS");
-        jPanel1.add(jLabel6, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 250, -1, -1));
+        jPanel1.add(jLabel6, new org.netbeans.lib.awtextra.AbsoluteConstraints(890, 220, -1, -1));
 
         blockedqueue1.setEditable(false);
         blockedqueue1.setColumns(20);
@@ -577,7 +577,7 @@ public void actualizarColaTerminados() {
         blockedqueue1.setFocusable(false);
         jScrollPane3.setViewportView(blockedqueue1);
 
-        jPanel1.add(jScrollPane3, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 270, 620, 170));
+        jPanel1.add(jScrollPane3, new org.netbeans.lib.awtextra.AbsoluteConstraints(870, 240, 620, 170));
 
         jpanelcpu1.setBorder(javax.swing.BorderFactory.createTitledBorder("CPU 1"));
         jpanelcpu1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
@@ -617,7 +617,7 @@ public void actualizarColaTerminados() {
         cpu1nombre.setText("Nombre");
         jpanelcpu1.add(cpu1nombre, new org.netbeans.lib.awtextra.AbsoluteConstraints(160, 20, -1, -1));
 
-        jPanel1.add(jpanelcpu1, new org.netbeans.lib.awtextra.AbsoluteConstraints(670, 190, 250, 130));
+        jPanel1.add(jpanelcpu1, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 200, 250, 130));
 
         jPanel2.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0)));
         jPanel2.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
@@ -672,7 +672,7 @@ public void actualizarColaTerminados() {
         jLabel7.setText("CREAR UN NUEVO PROCESO:");
         jPanel2.add(jLabel7, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 20, -1, -1));
 
-        jPanel1.add(jPanel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(670, 330, 380, 270));
+        jPanel1.add(jPanel2, new org.netbeans.lib.awtextra.AbsoluteConstraints(220, 340, 380, 270));
 
         guardar.setText("GUARDAR");
         guardar.addActionListener(new java.awt.event.ActionListener() {
@@ -680,7 +680,7 @@ public void actualizarColaTerminados() {
                 guardarActionPerformed(evt);
             }
         });
-        jPanel1.add(guardar, new org.netbeans.lib.awtextra.AbsoluteConstraints(1070, 570, -1, -1));
+        jPanel1.add(guardar, new org.netbeans.lib.awtextra.AbsoluteConstraints(620, 580, -1, -1));
 
         estadisticas.setText("ESTADÍSTICAS");
         estadisticas.addActionListener(new java.awt.event.ActionListener() {
@@ -688,7 +688,7 @@ public void actualizarColaTerminados() {
                 estadisticasActionPerformed(evt);
             }
         });
-        jPanel1.add(estadisticas, new org.netbeans.lib.awtextra.AbsoluteConstraints(900, 610, -1, -1));
+        jPanel1.add(estadisticas, new org.netbeans.lib.awtextra.AbsoluteConstraints(450, 620, -1, -1));
 
         graficos.setText("GRÁFICOS");
         graficos.addActionListener(new java.awt.event.ActionListener() {
@@ -696,10 +696,7 @@ public void actualizarColaTerminados() {
                 graficosActionPerformed(evt);
             }
         });
-        jPanel1.add(graficos, new org.netbeans.lib.awtextra.AbsoluteConstraints(730, 610, -1, -1));
-
-        jLabel14.setText("(hacer guardar, graficos y stats)");
-        jPanel1.add(jLabel14, new org.netbeans.lib.awtextra.AbsoluteConstraints(1030, 610, -1, -1));
+        jPanel1.add(graficos, new org.netbeans.lib.awtextra.AbsoluteConstraints(280, 620, -1, -1));
 
         cargar.setText("CARGAR");
         cargar.addActionListener(new java.awt.event.ActionListener() {
@@ -707,7 +704,7 @@ public void actualizarColaTerminados() {
                 cargarActionPerformed(evt);
             }
         });
-        jPanel1.add(cargar, new org.netbeans.lib.awtextra.AbsoluteConstraints(1070, 530, -1, -1));
+        jPanel1.add(cargar, new org.netbeans.lib.awtextra.AbsoluteConstraints(620, 540, -1, -1));
 
         jpanelcpu2.setBorder(javax.swing.BorderFactory.createTitledBorder("CPU 2"));
         jpanelcpu2.setToolTipText("");
@@ -748,7 +745,7 @@ public void actualizarColaTerminados() {
         cpu2nombre.setText("Nombre");
         jpanelcpu2.add(cpu2nombre, new org.netbeans.lib.awtextra.AbsoluteConstraints(160, 20, -1, -1));
 
-        jPanel1.add(jpanelcpu2, new org.netbeans.lib.awtextra.AbsoluteConstraints(940, 190, 250, 130));
+        jPanel1.add(jpanelcpu2, new org.netbeans.lib.awtextra.AbsoluteConstraints(310, 200, 250, 130));
 
         jpanelcpu3.setBorder(javax.swing.BorderFactory.createTitledBorder("CPU 3"));
         jpanelcpu3.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
@@ -788,7 +785,7 @@ public void actualizarColaTerminados() {
         cpu3pc.setText("Estado PC");
         jpanelcpu3.add(cpu3pc, new org.netbeans.lib.awtextra.AbsoluteConstraints(100, 80, -1, -1));
 
-        jPanel1.add(jpanelcpu3, new org.netbeans.lib.awtextra.AbsoluteConstraints(1210, 190, 250, 130));
+        jPanel1.add(jpanelcpu3, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 200, 250, 130));
 
         osCPU1.setBorder(javax.swing.BorderFactory.createTitledBorder("CPU 1"));
         osCPU1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
@@ -797,7 +794,7 @@ public void actualizarColaTerminados() {
         os1.setText("Ejecutando Sistema Operativo");
         osCPU1.add(os1, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 30, -1, -1));
 
-        jPanel1.add(osCPU1, new org.netbeans.lib.awtextra.AbsoluteConstraints(670, 100, 250, 80));
+        jPanel1.add(osCPU1, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 110, 250, 80));
 
         osCPU2.setBorder(javax.swing.BorderFactory.createTitledBorder("CPU 2"));
         osCPU2.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
@@ -806,7 +803,7 @@ public void actualizarColaTerminados() {
         os2.setText("Ejecutando Sistema Operativo");
         osCPU2.add(os2, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 30, -1, -1));
 
-        jPanel1.add(osCPU2, new org.netbeans.lib.awtextra.AbsoluteConstraints(940, 100, 250, 80));
+        jPanel1.add(osCPU2, new org.netbeans.lib.awtextra.AbsoluteConstraints(310, 110, 250, 80));
 
         osCPU3.setBorder(javax.swing.BorderFactory.createTitledBorder("CPU 3"));
         osCPU3.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
@@ -815,13 +812,13 @@ public void actualizarColaTerminados() {
         os3.setText("Ejecutando Sistema Operativo");
         osCPU3.add(os3, new org.netbeans.lib.awtextra.AbsoluteConstraints(30, 30, -1, -1));
 
-        jPanel1.add(osCPU3, new org.netbeans.lib.awtextra.AbsoluteConstraints(1210, 100, 250, 80));
+        jPanel1.add(osCPU3, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 110, 250, 80));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, 1484, Short.MAX_VALUE)
+            .addComponent(jPanel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -966,7 +963,6 @@ public void actualizarColaTerminados() {
     private javax.swing.JLabel jLabel11;
     private javax.swing.JLabel jLabel12;
     private javax.swing.JLabel jLabel13;
-    private javax.swing.JLabel jLabel14;
     private javax.swing.JLabel jLabel15;
     private javax.swing.JLabel jLabel16;
     private javax.swing.JLabel jLabel17;

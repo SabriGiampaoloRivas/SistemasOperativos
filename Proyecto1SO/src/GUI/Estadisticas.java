@@ -263,7 +263,6 @@ public void uuupdateStatisticsGUI() {
 
         jPanel1 = new javax.swing.JPanel();
         jLabel1 = new javax.swing.JLabel();
-        regresar = new javax.swing.JButton();
         General = new javax.swing.JPanel();
         jLabel2 = new javax.swing.JLabel();
         jLabel3 = new javax.swing.JLabel();
@@ -340,21 +339,14 @@ public void uuupdateStatisticsGUI() {
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
+        jPanel1.setBackground(new java.awt.Color(204, 204, 204));
         jPanel1.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel1.setFont(new java.awt.Font("Helvetica Neue", 1, 18)); // NOI18N
         jLabel1.setText("ESTADÍSTICAS");
         jPanel1.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(430, 10, -1, -1));
 
-        regresar.setText("REGRESAR");
-        regresar.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                regresarActionPerformed(evt);
-            }
-        });
-        jPanel1.add(regresar, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 10, -1, -1));
-
-        General.setBackground(new java.awt.Color(204, 255, 255));
+        General.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         General.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel2.setFont(new java.awt.Font("Helvetica Neue", 1, 14)); // NOI18N
@@ -398,7 +390,7 @@ public void uuupdateStatisticsGUI() {
 
         jPanel1.add(General, new org.netbeans.lib.awtextra.AbsoluteConstraints(20, 50, 380, 210));
 
-        FCFS.setBackground(new java.awt.Color(204, 204, 255));
+        FCFS.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         FCFS.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel6.setFont(new java.awt.Font("Helvetica Neue", 1, 14)); // NOI18N
@@ -442,7 +434,7 @@ public void uuupdateStatisticsGUI() {
 
         jPanel1.add(FCFS, new org.netbeans.lib.awtextra.AbsoluteConstraints(430, 470, 270, 190));
 
-        SJF.setBackground(new java.awt.Color(204, 204, 255));
+        SJF.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         SJF.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel7.setFont(new java.awt.Font("Helvetica Neue", 1, 14)); // NOI18N
@@ -486,7 +478,7 @@ public void uuupdateStatisticsGUI() {
 
         jPanel1.add(SJF, new org.netbeans.lib.awtextra.AbsoluteConstraints(430, 260, 270, 190));
 
-        RoundRobin.setBackground(new java.awt.Color(204, 204, 255));
+        RoundRobin.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         RoundRobin.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel8.setFont(new java.awt.Font("Helvetica Neue", 1, 14)); // NOI18N
@@ -530,7 +522,7 @@ public void uuupdateStatisticsGUI() {
 
         jPanel1.add(RoundRobin, new org.netbeans.lib.awtextra.AbsoluteConstraints(720, 260, 270, 190));
 
-        SRT.setBackground(new java.awt.Color(204, 204, 255));
+        SRT.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         SRT.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel10.setFont(new java.awt.Font("Helvetica Neue", 1, 14)); // NOI18N
@@ -574,7 +566,7 @@ public void uuupdateStatisticsGUI() {
 
         jPanel1.add(SRT, new org.netbeans.lib.awtextra.AbsoluteConstraints(430, 50, 270, 190));
 
-        HRRN.setBackground(new java.awt.Color(204, 204, 255));
+        HRRN.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         HRRN.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jLabel11.setFont(new java.awt.Font("Helvetica Neue", 1, 14)); // NOI18N
@@ -637,12 +629,6 @@ public void uuupdateStatisticsGUI() {
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
-
-    private void regresarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_regresarActionPerformed
-        FuncionesInterfaz.VolverMenu();;
-
-        this.setVisible(false);
-    }//GEN-LAST:event_regresarActionPerformed
 
     /**
      * @param args the command line arguments
@@ -749,7 +735,6 @@ public void uuupdateStatisticsGUI() {
     private javax.swing.JLabel procesosSJF;
     private javax.swing.JLabel procesosSRT;
     private javax.swing.JLabel procesosTerminados;
-    private javax.swing.JButton regresar;
     private javax.swing.JLabel throughput;
     private javax.swing.JLabel throughputFCFS;
     private javax.swing.JLabel throughputHRRN;
